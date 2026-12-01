@@ -14,6 +14,25 @@ import { faEnvelope } from '@fortawesome/free-solid-svg-icons'
 const currentTeam = [
   'Dominika Kuźbiel - koordynatorka',
   'Jowita Krawczyk - koordynatorka',
+  'Elżbieta Bąk',
+  'Jula Buczyńska',
+  'Oliwia Czerniawska',
+  'Zofia Czuma',
+  'Mikołaj Dziok',
+  'Aleksandra Jopek',
+  'Mikołaj Kapała',
+  'Natalia Koryluk',
+  'Iza Latkowska',
+  'Maria Lipka',
+  'Julia Nepelska',
+  'Joanna Noster',
+  'Julia Rudecka',
+  'Aniela Sawicka',
+  'Maja Siejka',
+  'Paweł Walczuk',
+  'Julia Wojda',
+  'Maksym Wysowski',
+  'Eliza Zajączkowska',
 ]
 
 export default function DyskusyjnyKlubFilmowyPsychomUWi() {

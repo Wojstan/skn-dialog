@@ -7,7 +7,27 @@ import { Subtitle } from 'components/Common/Subtitle'
 const currentTeam = [
   'Wiktoria Vincent Kopecka - koordynator merytoryczny',
   'Szymon Mleczak - koordynator logistyczny',
-  'Olga Traczyk - koordynatorka logistyczna'
+  'Olga Traczyk - koordynatorka logistyczna',
+  'Barbara Binkowska',
+  'Julia Ciach',
+  'Ula Czach',
+  'Magdalena Czwojdzińska',
+  'Maria Dondzik',
+  'Marta Gąsieniec',
+  'Oliwia Grzeszczuk',
+  'Alicja Jambroszczak',
+  'Karolina Lizińska',
+  'Amelia Maczuga',
+  'Katarzyna Mańk',
+  'Amelia Nowalska',
+  'Aleksandra Ogrodnik',
+  'Magdalena Pałgan',
+  'Maria Rząd',
+  'Julia Skowrońska',
+  'Zofia Szabelska',
+  'Alicja Wodzińska',
+  'Krystian Wojtuszkiewicz',
+  'Witold Żotkiewicz',
 ]
 
 const team = [

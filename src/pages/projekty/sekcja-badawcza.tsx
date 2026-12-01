@@ -6,6 +6,14 @@ import { Subtitle } from 'components/Common/Subtitle'
 
 const currentTeam = [
   'Gabriela Rejnhard - koordynatorka',
+  'Alicja Kacprzyk',
+  'Inga Błażejak',
+  'Julia Szymczyk',
+  'Łucja Perkowska',
+  'Martyna Bachar',
+  'Martyna Krzempek',
+  'Natalia Szeliga',
+  'Wiktoria	Kopecka',
 ]
 
 const team = [

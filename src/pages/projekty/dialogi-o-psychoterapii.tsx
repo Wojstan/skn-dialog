@@ -26,6 +26,22 @@ export default function DialogiOPsychoterapii() {
   banner="/images/dialogi/2025-26-banner.jpg"
   currentTeam={[
     'Zofia Lutek - koordynatorka',
+    'Zuzanna Banaszak',
+    'Yanina Bolbotenko',
+    'Lena Chrominska',
+    'Anna Cichoń',
+    'Gabriela Domalewska',
+    'Anastasiia Isaienko',
+    'Aniela Jaczewska-Hernandez',
+    'Alicja Jaźwińska',
+    'Julia Kwaśniewska',
+    'Franciszek Podziewski',
+    'Weronika Prządka',
+    'Nina Pyszko',
+    'Antonina Robak',
+    'Adam Stefaniak',
+    'Szymon Szot',
+    'Michał Świerczyński',
   ]}
   previousTeam={[
     'Zofia Lutek - koordynatorka',

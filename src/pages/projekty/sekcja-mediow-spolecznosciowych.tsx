@@ -7,6 +7,14 @@ import { Subtitle } from 'components/Common/Subtitle'
 const currentTeam = [
   'Karolina Białous - koordynatorka',
   'Julia Ciach - koordynatorka',
+  'Iga Bednarczyk',
+  'Maja Filoniuk',
+  'Aleksandra Jopek',
+  'Kamila Michalak',
+  'Michał Świerczyński',
+  'Hanna Zalech',
+  'Kaja Żurawiecka',
+  'Olga Lange',
 ]
 
 const team = [

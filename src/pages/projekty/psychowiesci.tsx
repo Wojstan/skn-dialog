@@ -8,6 +8,22 @@ import { Newsletter } from 'components/Newsletter/Newsletter'
 const currentTeam = [
   'Zuzanna Konieczna - koordynatorka newslettera',
   'Zet Kozłowskie - osoba koordynująca recenzje',
+  'Inga Błażejak',
+  'Gabriela Domalewska',
+  'Piotr Jarosz',
+  'Julia Krajewska',
+  'Martyna Krzempek',
+  'Aleksandra Lubkowska',
+  'Małgorzata Michalska',
+  'Urszula Nikścin',
+  'Hubert Patryn',
+  'Melania Piekarzewska',
+  'Patrycja Rakowska',
+  'Grzegorz Rawski',
+  'Magdalena Siebuła',
+  'Aleksandra Suska',
+  'Paulina Święs',
+  'Ola Zduńczyk',
 ]
 
 const previousTeam = [

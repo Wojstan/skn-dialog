@@ -73,26 +73,45 @@ export default function Konferencja() {
     {
       title: 'Sekcja Merytoryczna',
       people: [
-        'Martyna Krzempek',
-        'Łucja Niziołek',
+        'Martyna Krzempek - koordynatorka merytoryczna',
+        'Łucja Niziołek - koordynatorka merytoryczna',
+        'Ula Czach',
+        'Natalia Koryluk',
+        'Zet Kozłowskie',
+        'Julia Krajewska',
+        'Zofia Sienicka',
+        'Malwina Stempniewska',
       ],
     },
     {
       title: 'Sekcja Logistyczna',
       people: [
         'Hanna Ciekanowska - koordynatorka logistyczna',
+        'Emilia Bockenhaim',
+        'Maria Czwojdzińska',
+        'Marta Gąsieniec',
+        'Patrycja Kołodziejczak',
+        'Maria Lipka',
+        'Bartosz Werbiński',
       ],
     },
     {
       title: 'Sekcja PR',
       people: [
-        'koordynatorka PR',
+        'Urszula Nikścin - koordynatorka PR',
+        'Gabriela Bagińska',
+        'Jowita Krawczyk',
+        'Maria Mataczyńska',
+        'Weronika Orzeł',
+        'Melania Piekarzewska',
+        'Valeriia Shliakhova',
       ],
     },
     {
-      title: 'Graficzka',
+      title: 'Graficzki',
       people: [
         'Urszula Andrzejuk',
+        'Kaja Żurawiecka',
       ],
     },
   ]}
